@@ -6,16 +6,17 @@ Based in Portland, OR. I build backends and real-time systems that I measure und
 
 ## Projects
 
-Every number below comes from the project's own results page, linked in its row.
+Every number below comes from that project's own docs, linked in its row.
 
 | Project | What it is | Measured | Demo |
 |---|---|---|---|
-| [FieldTrack](https://github.com/Danie1Le/FieldTrack) | Real-time IoT fleet monitoring: MQTT ingest, PostGIS geofence alerts, a live Angular map over SignalR. .NET 10, Terraform on Azure. | [0 lost Readings across 10 forced crashes](https://github.com/Danie1Le/FieldTrack/blob/main/docs/RESULTS.md#headline-numbers) (300,004 of 300,004 stored). Its LLM agent answered [27 of 50 graded questions (54%)](https://github.com/Danie1Le/FieldTrack/blob/main/docs/RESULTS.md#ask-fieldtrack), against 2 of 50 (4%) for the same model without tools. | [20 s video](https://github.com/Danie1Le/FieldTrack/blob/main/docs/media/fieldtrack-demo.mp4) |
+| [FieldTrack](https://github.com/Danie1Le/FieldTrack) | Real-time IoT fleet monitoring: MQTT ingest, PostGIS geofence alerts, a live Angular map over SignalR. .NET 10, Terraform on Azure. | [0 of 300,004 readings lost across 10 forced crashes](https://github.com/Danie1Le/FieldTrack/blob/main/docs/RESULTS.md#headline-numbers); its LLM agent answered [54% of 50 graded questions](https://github.com/Danie1Le/FieldTrack/blob/main/docs/RESULTS.md#ask-fieldtrack), vs 4% without tools. | [20 s video](https://github.com/Danie1Le/FieldTrack/blob/main/docs/media/fieldtrack-demo.mp4) |
 | [Dropoff](https://github.com/Danie1Le/Dropoff) | Food-delivery backend of three Spring Boot services that trade Kafka events, with a React app that tracks the courier live. | [Order status reaches the screen in 67 ms median, 177 ms p95](https://github.com/Danie1Le/Dropoff#web-app-speed-and-size); Lighthouse performance 96-97, accessibility 100. | [45 s video](https://github.com/Danie1Le/Dropoff/blob/main/docs/media/web-demo.mp4) |
 | [OpenScope](https://github.com/Danie1Le/openscope) | Software oscilloscope engine in C++20, driven by SCPI over TCP and WebSocket, with a live web display. | [Live waveforms at 60 fps with a 1.48 ms median delay](https://github.com/Danie1Le/openscope/blob/main/docs/benchmarks.md#live-web-display-91); a [1-hour soak](https://github.com/Danie1Le/openscope/blob/main/docs/benchmarks.md#long-running-stability-soak-test) under four concurrent clients passed. | [21 s video](https://github.com/Danie1Le/openscope/blob/main/docs/media/openscope.mp4) |
-| [Rocket Telemetry Monitor](https://github.com/Danie1Le/Rocket-Telemetry-Monitor) | Rocket telemetry pipeline: Spring Boot ingest, a Python processor, SQS and DynamoDB, KEDA autoscaling on Kubernetes, Terraform for AWS. | [150,000 Readings intact across 29 forced pod kills](https://github.com/Danie1Le/Rocket-Telemetry-Monitor/blob/main/RESULTS.md#chaos), with none missing or extra. | [Results in charts](https://github.com/Danie1Le/Rocket-Telemetry-Monitor#results-in-pictures) |
+| [Rocket Telemetry Monitor](https://github.com/Danie1Le/Rocket-Telemetry-Monitor) | Rocket telemetry pipeline: Spring Boot ingest, a Python processor, SQS and DynamoDB, KEDA autoscaling on Kubernetes, Terraform for AWS. | [150,000 readings intact across 29 forced pod kills](https://github.com/Danie1Le/Rocket-Telemetry-Monitor/blob/main/RESULTS.md#chaos), with none missing or extra. | No video yet: [results in charts](https://github.com/Danie1Le/Rocket-Telemetry-Monitor#results-in-pictures) |
 
 ## How I work
 
 I build with Claude Code and review every change before it is committed. Each project keeps its design decisions in
-ADRs, its terms in a glossary and its measurements in a results file, so the numbers above can be checked and re-run.
+ADRs, its terms in a glossary and its measurements in its docs with the commands that produced them, so the numbers
+above can be checked and re-run.
