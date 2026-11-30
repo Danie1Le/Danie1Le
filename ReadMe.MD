@@ -1,68 +1,21 @@
-<div align="center">
-  
-# 👋 Hi, I'm Daniel Le
+# Daniel Le
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Software+Engineer;)](https://git.io/typing-svg)
+New-grad software engineer, graduating in May 2027 with a B.S. in Computer Science from the University of Portland.
+Based in Portland, OR. I build backends and real-time systems that I measure under load and failure.
+[Portfolio](https://danie1le.github.io/) · [LinkedIn](https://www.linkedin.com/in/danie1-le/)
 
-</div>
+## Projects
 
----
+Every number below comes from the project's own results page, linked in its row.
 
-## 🚀 About Me
+| Project | What it is | Measured | Demo |
+|---|---|---|---|
+| [FieldTrack](https://github.com/Danie1Le/FieldTrack) | Real-time IoT fleet monitoring: MQTT ingest, PostGIS geofence alerts, a live Angular map over SignalR. .NET 10, Terraform on Azure. | [0 lost Readings across 10 forced crashes](https://github.com/Danie1Le/FieldTrack/blob/main/docs/RESULTS.md#headline-numbers) (300,004 of 300,004 stored). Its LLM agent answered [27 of 50 graded questions (54%)](https://github.com/Danie1Le/FieldTrack/blob/main/docs/RESULTS.md#ask-fieldtrack), against 2 of 50 (4%) for the same model without tools. | [20 s video](https://github.com/Danie1Le/FieldTrack/blob/main/docs/media/fieldtrack-demo.mp4) |
+| [Dropoff](https://github.com/Danie1Le/Dropoff) | Food-delivery backend of three Spring Boot services that trade Kafka events, with a React app that tracks the courier live. | [Order status reaches the screen in 67 ms median, 177 ms p95](https://github.com/Danie1Le/Dropoff#web-app-speed-and-size); Lighthouse performance 96-97, accessibility 100. | [45 s video](https://github.com/Danie1Le/Dropoff/blob/main/docs/media/web-demo.mp4) |
+| [OpenScope](https://github.com/Danie1Le/openscope) | Software oscilloscope engine in C++20, driven by SCPI over TCP and WebSocket, with a live web display. | [Live waveforms at 60 fps with a 1.48 ms median delay](https://github.com/Danie1Le/openscope/blob/main/docs/benchmarks.md#live-web-display-91); a [1-hour soak](https://github.com/Danie1Le/openscope/blob/main/docs/benchmarks.md#long-running-stability-soak-test) under four concurrent clients passed. | [21 s video](https://github.com/Danie1Le/openscope/blob/main/docs/media/openscope.mp4) |
+| [Rocket Telemetry Monitor](https://github.com/Danie1Le/Rocket-Telemetry-Monitor) | Rocket telemetry pipeline: Spring Boot ingest, a Python processor, SQS and DynamoDB, KEDA autoscaling on Kubernetes, Terraform for AWS. | [150,000 Readings intact across 29 forced pod kills](https://github.com/Danie1Le/Rocket-Telemetry-Monitor/blob/main/RESULTS.md#chaos), with none missing or extra. | [Results in charts](https://github.com/Danie1Le/Rocket-Telemetry-Monitor#results-in-pictures) |
 
-I'm a **Computer Science student** at the **University of Portland** with a strong passion for software engineering. I love building reliable, well-structured applications and exploring designs that enhance everyday experiences.
+## How I work
 
----
-
-## 🎯 What I'm Up To
-
-🔭 **Currently Working On**  
-Sharpening my skills through personal projects and coursework
-
-👯 **Looking to Collaborate On**  
-Full-stack or backend projects that emphasize clean architecture and maintainable code
-
-💡 **Interests**  
-Software Development • Machine Learning • Problem Solving
-
----
-
-## 📫 Let's Connect
-
-<div align="left">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/danie1-le)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://danie1le.github.io/)
-
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Databases & Cloud
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+I build with Claude Code and review every change before it is committed. Each project keeps its design decisions in
+ADRs, its terms in a glossary and its measurements in a results file, so the numbers above can be checked and re-run.
